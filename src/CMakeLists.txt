@@ -8,6 +8,8 @@ set (CMAKE_CXX_STANDARD 11)
 add_subdirectory(exprparse)
 add_subdirectory(exprcalc)
 
+option(SYSTEM_GTEST "Use system gtest suite" OFF)
+
 if (BUILD_TESTING)
     add_subdirectory(tests)
 endif(BUILD_TESTING)
